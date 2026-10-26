@@ -1,0 +1,35 @@
+# Foulée
+
+> Bouge un peu, chaque jour.
+
+**Foulée** est une app iPhone et Apple Watch qui t'aide à garder une série
+d'activité quotidienne : une marche ou une course, chaque jour, et la série
+continue.
+
+[![Télécharger sur l'App Store](https://img.shields.io/badge/App_Store-Télécharger-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/fr/app/foul%C3%A9e-marche-s%C3%A9rie/id6774594192)
+[![Site](https://img.shields.io/badge/getfoulee.app-site-BF5AF2)](https://getfoulee.app)
+
+## Ce que fait l'app
+
+- 🔥 **La série** : un objectif par jour, un rappel juste avant ton créneau, et le record à battre.
+- 🚶‍♀️🏃 **Marche ou course** : Foulée reconnaît ce que tu fais et enregistre chaque portion dans Santé sous le bon sport.
+- ⌚️ **Apple Watch** : séances sur le poignet, complications, et une sortie lancée d'un côté se suit de l'autre.
+- 🗺️ **Le parcours** : la carte de chaque sortie, kilomètre par kilomètre.
+- 📊 **Le bilan** : la semaine et le mois en chiffres, à partager en image sans dire où ni quand tu sors.
+- 💧 **L'hydratation** : un verre par tape, enregistré dans Santé.
+- 🟦 **Garmin** : les montres Garmin passent par Garmin Connect et Santé, et une app Connect IQ est en route.
+
+Tes données restent sur tes appareils : pas de compte à créer, et aucun serveur à nous.
+
+## Les dépôts
+
+| Dépôt | |
+|---|---|
+| [**foulee**](https://github.com/getfoulee/foulee) | L'app iPhone, Apple Watch et Garmin (Swift 6, SwiftUI, HealthKit, Monkey C) |
+
+## Contact
+
+Une question, un bug : [ouvre une issue](https://github.com/getfoulee/foulee/issues/new) ou écris à
+[contact@getfoulee.app](mailto:contact@getfoulee.app).
+
+Fait en France 🇫🇷
