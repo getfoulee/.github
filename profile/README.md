@@ -7,6 +7,7 @@ d'activité quotidienne : une marche ou une course, chaque jour, et la série
 continue.
 
 [![Télécharger sur l'App Store](https://img.shields.io/badge/App_Store-Télécharger-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/fr/app/foul%C3%A9e-marche-s%C3%A9rie/id6774594192)
+[![Télécharger sur Connect IQ](https://img.shields.io/badge/Connect_IQ-Télécharger-007CC3?logo=garmin&logoColor=white)](https://apps.garmin.com/apps/8c11aa2c-7fc7-4e3d-8441-b2771626cbc7)
 [![Site](https://img.shields.io/badge/getfoulee.app-site-BF5AF2)](https://getfoulee.app)
 
 ## Ce que fait l'app
@@ -17,7 +18,7 @@ continue.
 - 🗺️ **Le parcours** : la carte de chaque sortie, kilomètre par kilomètre.
 - 📊 **Le bilan** : la semaine et le mois en chiffres, à partager en image sans dire où ni quand tu sors.
 - 💧 **L'hydratation** : un verre par tape, enregistré dans Santé.
-- 🟦 **Garmin** : les montres Garmin passent par Garmin Connect et Santé, et une app Connect IQ est en route.
+- 🟦 **Garmin** : [l'app Connect IQ](https://apps.garmin.com/apps/8c11aa2c-7fc7-4e3d-8441-b2771626cbc7) met ta série et tes compteurs du jour au poignet, et lance tes séances de marche ou de course depuis la montre.
 
 Tes données restent sur tes appareils : pas de compte à créer, et aucun serveur à nous.
 
