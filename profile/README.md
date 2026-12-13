@@ -3,8 +3,8 @@
 > Bouge un peu, chaque jour.
 
 **Foulée** est une app iPhone et Apple Watch qui t'aide à garder une série
-d'activité quotidienne : une marche ou une course, chaque jour, et la série
-continue.
+d'activité quotidienne, quel que soit ton sport : chaque séance enregistrée dans
+Santé compte, et la série continue.
 
 [![Télécharger sur l'App Store](https://img.shields.io/badge/App_Store-Télécharger-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/fr/app/foul%C3%A9e-marche-s%C3%A9rie/id6774594192)
 [![Télécharger sur Connect IQ](https://img.shields.io/badge/Connect_IQ-Télécharger-007CC3?logo=garmin&logoColor=white)](https://apps.garmin.com/apps/8c11aa2c-7fc7-4e3d-8441-b2771626cbc7)
@@ -12,13 +12,14 @@ continue.
 
 ## Ce que fait l'app
 
-- 🔥 **La série** : un objectif par jour, un rappel juste avant ton créneau, et le record à battre.
-- 🚶‍♀️🏃 **Marche ou course** : Foulée reconnaît ce que tu fais et enregistre chaque portion dans Santé sous le bon sport.
-- ⌚️ **Apple Watch** : séances sur le poignet, complications, et une sortie lancée d'un côté se suit de l'autre.
+- 🔥 **La série** : un objectif par jour, un rappel si tu le demandes, et le record à battre.
+- 🏃 **Tous tes sports** : marche, course, randonnée, trail, vélo, natation, triathlon, ski, renfo, HIIT, yoga et machines. Chaque séance montre les chiffres de son sport.
+- ⌚️ **Apple Watch** : séances au poignet, complications, et une sortie lancée d'un côté se suit de l'autre.
+- 🏋️ **En salle** : les séries, les répétitions et les charges au poignet, tes salles et tes routines préparées sur l'iPhone.
 - 🗺️ **Le parcours** : la carte de chaque sortie, kilomètre par kilomètre.
 - 📊 **Le bilan** : la semaine et le mois en chiffres, à partager en image sans dire où ni quand tu sors.
 - 💧 **L'hydratation** : un verre par tape, enregistré dans Santé.
-- 🟦 **Garmin** : [l'app Connect IQ](https://apps.garmin.com/apps/8c11aa2c-7fc7-4e3d-8441-b2771626cbc7) met ta série et tes compteurs du jour au poignet, et lance tes séances de marche ou de course depuis la montre.
+- 🟦 **Garmin** : [l'app Connect IQ](https://apps.garmin.com/apps/8c11aa2c-7fc7-4e3d-8441-b2771626cbc7) met ta série et tes compteurs du jour au poignet, et lance tes séances depuis la montre.
 
 Tes données restent sur tes appareils : pas de compte à créer, et aucun serveur à nous.
 
@@ -27,6 +28,7 @@ Tes données restent sur tes appareils : pas de compte à créer, et aucun serve
 | Dépôt | |
 |---|---|
 | [**foulee**](https://github.com/getfoulee/foulee) | L'app iPhone, Apple Watch et Garmin (Swift 6, SwiftUI, HealthKit, Monkey C) |
+| [**web**](https://github.com/getfoulee/web) | Le site [getfoulee.app](https://getfoulee.app) (Astro) |
 
 ## Contact
 
