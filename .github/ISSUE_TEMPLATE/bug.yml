@@ -1,0 +1,43 @@
+name: Bug
+description: Something does not work / Quelque chose ne marche pas
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public: hide your health data, your route and your address in screenshots.
+        Cette page est publique : cache tes données de santé, ton parcours et ton adresse sur les captures.
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options:
+        - iPhone
+        - Apple Watch
+        - Garmin
+        - Android
+        - getfoulee.app
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Foulée and the system or the watch model / Foulée et le système ou le modèle de montre
+      placeholder: Foulée 1.78, iOS 26.2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens / Ce qui se passe
+      description: And what you expected / Et ce que tu attendais
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it again / Comment le revoir
+      placeholder: |
+        1.
+        2.
