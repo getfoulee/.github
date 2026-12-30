@@ -1,0 +1,15 @@
+name: Idea / Idée
+description: Something Foulée could do / Quelque chose que Foulée pourrait faire
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you are trying to do / Ce que tu cherches à faire
+      description: The need first, the solution after / Le besoin d'abord, la solution ensuite
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: What you do today / Comment tu fais aujourd'hui

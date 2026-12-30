@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security / Sécurité
+    url: https://github.com/getfoulee/.github/blob/main/SECURITY.md
+    about: Report a flaw by e-mail, not here / Signale une faille par e-mail, pas ici
