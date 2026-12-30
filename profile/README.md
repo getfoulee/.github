@@ -20,7 +20,7 @@ tes jours d'affilée continuent. La version Android est en construction.
 - 🗺️ **Le parcours** : la carte de chaque sortie, kilomètre par kilomètre.
 - 📊 **Le bilan** : la semaine et le mois en chiffres, à partager en image sans dire où ni quand tu sors.
 - 💧 **L'hydratation** : un verre par tape, enregistré dans Santé.
-- 🟦 **Garmin** : [l'app Connect IQ](https://apps.garmin.com/apps/8c11aa2c-7fc7-4e3d-8441-b2771626cbc7) met tes jours d'affilée et tes compteurs du jour au poignet, et lance tes séances depuis la montre.
+- 🟦 **Garmin** : [l'app Connect IQ](https://apps.garmin.com/apps/8c11aa2c-7fc7-4e3d-8441-b2771626cbc7) met tes jours d'affilée et tes compteurs du jour au poignet, enregistre onze sports, de la randonnée à la piscine, et note tes verres d'eau.
 
 L'app parle français et anglais. Tes données restent sur tes appareils : pas de compte à créer, et aucun
 serveur à nous.
@@ -29,14 +29,16 @@ serveur à nous.
 
 La même app arrive sur Android : mêmes écrans, mêmes règles pour compter tes jours d'affilée, avec
 Santé Connect à la place de Santé. Elle se construit à découvert dans le dépôt
-[**android**](https://github.com/getfoulee/android). Rien à installer pour l'instant :
+[**android**](https://github.com/getfoulee/android). L'accueil et l'objectif
+sont déjà là, il n'y a rien à installer pour l'instant :
 [la feuille de route](https://github.com/getfoulee/android/blob/main/docs/ROADMAP.md) dit où elle en est.
 
 ## Les dépôts
 
 | Dépôt | |
 |---|---|
-| [**foulee**](https://github.com/getfoulee/foulee) | L'app iPhone, Apple Watch et Garmin (Swift 6, SwiftUI, HealthKit, Monkey C) |
+| [**foulee**](https://github.com/getfoulee/foulee) | L'app iPhone et Apple Watch (Swift 6, SwiftUI, HealthKit) |
+| [**garmin**](https://github.com/getfoulee/garmin) | L'app des montres Garmin (Monkey C, Connect IQ) |
 | [**android**](https://github.com/getfoulee/android) | L'app Android, en développement (Kotlin, Jetpack Compose, Santé Connect) |
 | [**web**](https://github.com/getfoulee/web) | Le site [getfoulee.app](https://getfoulee.app) (Astro) |
 
